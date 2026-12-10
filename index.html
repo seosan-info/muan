@@ -4462,5 +4462,17 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape' && !bm.hidden
     <button class="im-close" type="button" id="imclose">닫기</button>
   </div>
 </div>
+<script>
+/* 허브로 돌아갈 때도 ?me=1 을 유지 — 조회수 제외가 왕복에서 끊기지 않게 (2026-12-10) */
+(function(){ try {
+  var meOn = /[?&]me=1/.test(location.search) || (typeof statOff === 'function' && statOff());
+  if (!meOn) return;
+  document.querySelectorAll('a.hero-hub, a[data-hub-back]').forEach(function(a){
+    var h = a.getAttribute('href') || '';
+    if (!h || /[?&]me=1/.test(h)) return;
+    a.setAttribute('href', h + (h.indexOf('?') >= 0 ? '&' : '?') + 'me=1');
+  });
+} catch(e){} })();
+</script>
 </body>
 </html>
