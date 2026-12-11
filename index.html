@@ -1769,7 +1769,10 @@ const TERM_INFO = {"name":"무안버스터미널(고속·시외·군내)","addr"
 const TERM_ROUTES = [{"id":"inter-seoul","dest":"서울(센트럴시티)","kind":"고속","fare":"터미널·티머니 확인","dur":"약 4시간","dirs":[{"d":"상행","p":"무안 → 센트럴시티","t":[]}],"times":[],"book":"txb","srch":"무안 서울","note":"무안에서 서울로 가는 고속버스는 하루 몇 회뿐입니다. 출발 시각·요금은 시외버스 통합예매(1668-2518)와 터미널 안내로 확인하세요."},{"id":"inter-gwangju","dest":"광주(유스퀘어)","kind":"시외","fare":"터미널·버스타고 확인","dur":"약 1시간","dirs":[{"d":"상행","p":"무안 → 광주","t":[]}],"times":[],"book":"bustago","srch":"무안 광주","note":"무안·남악에서 광주로 가는 시외버스가 자주 섭니다. 시각은 버스타고와 터미널 창구에서 확인하세요."},{"id":"inter-mokpo","dest":"목포(종합버스터미널)","kind":"시외","fare":"터미널·버스타고 확인","dur":"약 30분","dirs":[{"d":"하행","p":"무안·남악 → 목포","t":[]}],"times":[],"book":"bustago","srch":"무안 목포","note":"무안군 농어촌버스·시내버스로도 목포에 갈 수 있습니다. 배차가 잦은 구간입니다."},{"id":"inter-suncheon","dest":"순천","kind":"시외","fare":"터미널·버스타고 확인","dur":"약 1시간 40분","dirs":[{"d":"상행","p":"무안 → 순천","t":[]}],"times":[],"book":"bustago","srch":"무안 순천","note":"하루 몇 회 운행합니다. 시각은 버스타고에서 확인하세요."},{"id":"train-mokpo","dest":"목포역 (KTX·ITX·무궁화)","kind":"기차","fare":"코레일 요금표","dur":"무안터미널에서 차로 약 20분","dirs":[{"d":"상행","p":"목포 → 용산·수서","t":[]},{"d":"하행","p":"목포 → 나주·광주송정","t":[]}],"times":[],"book":"korail","srch":"목포역","note":"무안군에는 여객철도역이 없어 KTX·ITX는 목포역이나 나주역에서 탑니다. 시각은 코레일 시간표로 확인하세요."},{"id":"air-muan","dest":"무안국제공항 (국내선·국제선)","kind":"항공","fare":"항공사 확인","dur":"무안터미널에서 차로 약 15분","dirs":[{"d":"국내선","p":"무안 → 김포·제주","t":[]}],"times":[],"book":"air","srch":"무안공항","note":"무안공항은 무안읍에서 가까워 공항버스 없이도 차로 15분 안팎입니다. 운항 편은 항공사·공항공사 안내로 확인하세요."}];
 const TERM_BOOK = {
   kobus: 'https://www.kobus.co.kr/mrs/rotinf.do',
-  bustago: 'https://www.bustago.or.kr/newweb/kr/ticket/ticket.do'
+  bustago: 'https://www.bustago.or.kr/newweb/kr/ticket/ticket.do',
+  korail: 'https://www.korail.com/ticket/main',
+  txb: 'https://www.kobus.co.kr/mrs/rotinf.do',
+  air: 'https://www.airport.co.kr/muan/'
 };
 const TERM_BANDS = [['am','오전 (~12시)'],['pm','오후 (12~18시)'],['ev','저녁 (18시~)']];
 const TERM_KINDS = [['고속','고속'],['시외','시외'],['공항','공항']];
